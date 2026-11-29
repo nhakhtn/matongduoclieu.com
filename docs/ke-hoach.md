@@ -67,7 +67,8 @@ Mô hình **cụm chủ đề**: mỗi chủ đề lớn có một bài trụ c�
 - ✅ **Quế**: "Quế: Hương Thơm Của Những Con Đường Gia Vị" (`content/posts/que.md`)
 - ✅ **Đông trùng hạ thảo**: "Đông Trùng Hạ Thảo: Con Sâu Đắt Hơn Vàng Và Những Điều Ít Ai Kể" (`content/posts/dong-trung-ha-thao.md`)
 - ✅ **Linh chi**: "Nấm Linh Chi: Từ Tiên Thảo Trong Truyền Thuyết Tới Chiếc Nấm Trồng Trên Mùn Cưa" (`content/posts/linh-chi.md`)
-- Tam thất, hà thủ ô đỏ, cam thảo, gừng, nghệ, táo đỏ, kỷ tử
+- ✅ **Gừng**: "Gừng: Củ Rễ Cay Nồng Đi Khắp Năm Châu" (`content/posts/gung.md`)
+- Tam thất, hà thủ ô đỏ, cam thảo, nghệ, táo đỏ, kỷ tử
 - Bài nối hai cụm: ✅ "Mật ong trong bào chế Đông y", ✅ "Sâm ngâm mật ong", ✅ "Quế và mật ong"; còn có thể viết "Gừng mật ong"…
 
 ## Giai đoạn 4: Sản phẩm Shopee

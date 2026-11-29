@@ -45,7 +45,7 @@ Liều trong sách là **20–50 g mỗi ngày**, và có thể tới 100–150 
 
 ## 2. Gừng mật ong: dùng được, đừng lạm dụng
 
-Với cảm lạnh, đau họng, một ly gừng mật ong ấm rất dễ chịu. Đông y xem gừng tính ấm, và phần tác dụng lên cơn ho thì mật ong có bằng chứng rõ hơn.
+Với cảm lạnh, đau họng, một ly gừng mật ong ấm rất dễ chịu. Đông y xem gừng tính ấm, và phần tác dụng lên cơn ho thì mật ong có bằng chứng rõ hơn. Muốn hiểu kỹ về gừng — từ sinh khương, can khương tới những gì khoa học đã kiểm chứng — xem bài [Gừng: Củ Rễ Cay Nồng Đi Khắp Năm Châu](/bai-viet/gung).
 
 Nhưng hãy nhớ đây chỉ là đồ uống, không phải thuốc kháng virus. Năm 2021, khi nhiều người uống chanh, sả, gừng để phòng Covid, [bác sĩ Đào Thị Yến Thủy](https://vnexpress.net/gung-chanh-sa-co-phai-than-duoc-tri-covid-19-4349192.html) (BV Đa khoa Tâm Anh TP.HCM) cho biết chưa có nghiên cứu nào cho thấy chúng ức chế được virus. Bà cũng lưu ý không nên dùng lượng lớn liên tục trong thời gian dài, và không nên uống lúc đói vì ảnh hưởng tới dạ dày.
 

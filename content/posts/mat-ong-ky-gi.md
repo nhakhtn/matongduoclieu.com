@@ -99,7 +99,7 @@ Danh sách này ngắn hơn, nhưng quan trọng hơn nhiều:
 | Điều cần tránh | Vì sao |
 |---|---|
 | **Cho trẻ dưới 1 tuổi dùng mật ong** | [Nguy cơ ngộ độc botulinum](/bai-viet/tre-duoi-1-tuoi-khong-an-mat-ong), kể cả rơ lưỡi hay hấp chín |
-| **Ngâm tỏi, gừng, ớt, thảo mộc tươi trong mật để ngoài lâu ngày** | [Có thể tạo môi trường cho vi khuẩn](/bai-viet/bai-thuoc-dan-gian-tu-mat-ong), nguy cơ botulinum |
+| **Ngâm tỏi, [gừng](/bai-viet/gung), ớt, thảo mộc tươi trong mật để ngoài lâu ngày** | [Có thể tạo môi trường cho vi khuẩn](/bai-viet/bai-thuoc-dan-gian-tu-mat-ong), nguy cơ botulinum |
 | **Dùng nhiều nếu bị tiểu đường** | Mật vẫn là đường, cần tính vào khẩu phần và hỏi bác sĩ |
 | **Dùng khi đã dị ứng mật ong, phấn hoa, sản phẩm từ ong** | Có thể gây phản ứng dị ứng |
 | **Dùng mật lạ, mật hoa độc** | Mật từ cây độc có thể gây ngộ độc, như [mật đỗ quyên](/bai-viet/mat-ong-rung-va-mat-ong-nuoi) |
