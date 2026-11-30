@@ -127,7 +127,7 @@ Trong tiếng Việt, chữ "sâm" được dùng cho rất nhiều vị thuốc
 | Nhân sâm (sâm Cao Ly, sâm Hàn Quốc) | *Panax ginseng* | ✔ Có |
 | Tây dương sâm (sâm Mỹ) | *Panax quinquefolius* | ✔ Có |
 | Sâm Ngọc Linh (sâm Việt Nam) | *Panax vietnamensis* | ✔ Có |
-| Tam thất | *Panax notoginseng* | ✔ Có, là "anh em" của nhân sâm |
+| [Tam thất](/bai-viet/tam-that) | *Panax notoginseng* | ✔ Có, là "anh em" của nhân sâm |
 | Đảng sâm | *Codonopsis* | ✘ Không, họ Hoa chuông |
 | Sâm Bố Chính | *Abelmoschus sagittifolius* | ✘ Không, họ Bông |
 | Huyền sâm | *Scrophularia* | ✘ Không |

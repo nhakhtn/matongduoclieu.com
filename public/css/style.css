@@ -130,6 +130,7 @@ section { margin-top: 40px; }
 time { color: var(--muted); font-size: 0.88rem; }
 
 /* Article */
+.post-header { max-width: 720px; }
 .post-header h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; margin: 0 0 8px; }
 .post-meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 24px; }
 .prose { max-width: 720px; font-size: 1.05rem; }
@@ -164,6 +165,9 @@ time { color: var(--muted); font-size: 0.88rem; }
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); background: var(--card); padding-block: 36px 28px; color: var(--muted); font-size: 0.9rem; }
 .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+/* Trang bài viết: footer cùng độ rộng với cột nội dung (.prose 720px) */
+.page-article .site-footer .footer-grid,
+.page-article .site-footer .copyright { max-width: 720px; }
 .footer-grid p { margin: 4px 0 0; }
 .footer-links { display: flex; flex-direction: column; gap: 4px; }
 .footer-links a, .footer-grid a { color: var(--muted); }

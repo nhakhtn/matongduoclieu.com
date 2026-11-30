@@ -80,7 +80,7 @@ Vì sao phải nhẹ tay? Khi bị nung nóng, mật ong sinh ra **HMF** (hydrox
 
 ## Bảo quản mật ong đúng cách
 
-- **Đậy kín nắp**, để nơi khô ráo, tránh nắng trực tiếp. Mật ong hút ẩm từ không khí; mật bị nhiễm ẩm có thể lên men, có mùi chua, sủi bọt.
+- **Đậy kín nắp**, để nơi khô ráo, tránh nắng trực tiếp. Mật ong hút ẩm từ không khí; mật bị nhiễm ẩm có thể lên men, có mùi chua, sủi bọt. Muốn biết mật để bao lâu thì hỏng và dấu hiệu nào cho thấy mật đã lên men, xem bài [Mật ong pha nước nóng có hỏng không? Mật ong có hết hạn không?](/bai-viet/mat-ong-nuoc-nong).
 - **Dùng thìa khô** khi lấy mật.
 - **Không cần để tủ lạnh.** Nhiệt độ phòng là đủ, và nhiệt độ mát còn khiến mật nhanh đóng đường hơn.
 - Nếu mật kết tinh và bạn thấy **có lớp chất lỏng loãng nổi trên mặt, mùi chua, có bọt**, đó có thể là dấu hiệu mật đã lên men do quá nhiều nước. Khi đó không nên dùng.

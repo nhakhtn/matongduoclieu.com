@@ -97,6 +97,20 @@ ON CONFLICT(slug) DO UPDATE SET
   image_url = excluded.image_url, buy_url = excluded.buy_url,
   category = excluded.category, sort_order = excluded.sort_order, active = excluded.active;
 
+-- Viên ngậm gừng An Khương dạng túi (Gừng Kỳ Sơn): thêm ngày 29/11/2026
+INSERT INTO products (slug, name, summary, price, image_url, buy_url, category, sort_order, active) VALUES
+('vien-ngam-gung-an-khuong',
+ 'Viên Ngậm Gừng An Khương Dạng Túi - Gừng Kỳ Sơn',
+ 'Viên ngậm gừng sẻ núi Kỳ Sơn (Nghệ An) – An Khương, dạng túi 50g, vị cay dịu. Có các gói 20g, 30g, 50g.',
+ 70000,
+ 'https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mcbxpuxhxrut62@resize_w600_nl',
+ 'https://s.shopee.vn/5qA7p8N7Nk',
+ 'duoc-lieu', 7, 1)
+ON CONFLICT(slug) DO UPDATE SET
+  name = excluded.name, summary = excluded.summary, price = excluded.price,
+  image_url = excluded.image_url, buy_url = excluded.buy_url,
+  category = excluded.category, sort_order = excluded.sort_order, active = excluded.active;
+
 -- Khách thấy ngay bản mới (xem src/lib/page-cache.ts)
 INSERT INTO settings (key, value) VALUES ('cache_version', '1')
   ON CONFLICT(key) DO UPDATE SET value = CAST(CAST(value AS INTEGER) + 1 AS TEXT), updated_at = datetime('now');

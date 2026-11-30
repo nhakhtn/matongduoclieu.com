@@ -12,7 +12,7 @@ Ai từng đi bốc thuốc bắc chắc đã thấy những viên hoàn mềm, 
 
 Mật ong là một trong những tá dược lâu đời nhất của Đông y. Sách của GS. Đỗ Tất Lợi ghi một công dụng của mật ong rất ngắn gọn: [làm tá dược chế thuốc viên hay các dạng thuốc khác](https://vnras.com/mat-ong-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/). Đến nay, theo [một tổng quan năm 2026](https://www.tiprpress.com/ywpjyj/article/pdf/20260729) trên tạp chí *Drug Evaluation Research* (Trung Quốc), **hoàn mật vẫn chiếm khoảng một nửa** số loại thuốc hoàn được ghi trong Dược điển Trung Quốc bản 2025.
 
-Bài này kể về những cách người xưa dùng mật trong bào chế thuốc, và những gì có thể học từ đó khi làm viên nghệ mật ong ở nhà.
+Bài này kể về những cách người xưa dùng mật trong bào chế thuốc, và những gì có thể học từ đó khi làm viên nghệ mật ong ở nhà. Đọc thêm về bản thân củ nghệ: [Nghệ: Củ Vàng Đắng Cay Và Những Lời Thổi Phồng Về Curcumin](/bai-viet/nghe)
 
 <figure>
   <img src="/media/posts/mat-ong-trong-bao-che-dong-y/01-tiem-thuoc-bac.webp" width="1200" height="1200" alt="Mặt tiền một tiệm thuốc bắc lâu đời ở Đài Bắc với biển hiệu chữ Hán, tủ thuốc gỗ nhiều ngăn và quầy kính bày các hộp thuốc" loading="lazy">

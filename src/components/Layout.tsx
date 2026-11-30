@@ -104,7 +104,7 @@ export const Layout = (props: Props) => {
         <link rel="stylesheet" href={`/css/style.css?v=${props.assetVersion}`} />
         {(props.jsonLd ?? []).map(jsonScript)}
       </head>
-      <body>
+      <body class={props.type === 'article' ? 'page-article' : undefined}>
         <header class="site-header">
           <div class="container">
             <a href="/" class="logo">
@@ -134,7 +134,8 @@ export const Layout = (props: Props) => {
           {children}
         </main>
         <footer class="site-footer">
-          <div class="container footer-grid">
+          <div class="container">
+            <div class="footer-grid">
             <div>
               <strong>{siteName}</strong>
               <div class="footer-about">{raw(site.footer_html)}</div>
@@ -163,9 +164,10 @@ export const Layout = (props: Props) => {
                 ))}
               <a href="/lien-he">Liên hệ</a>
             </div>
-          </div>
-          <div class="container copyright">
-            {copyrightText(site)}
+            </div>
+            <div class="copyright">
+              {copyrightText(site)}
+            </div>
           </div>
         </footer>
         <script src={`/js/site.js?v=${props.assetVersion}`} defer></script>

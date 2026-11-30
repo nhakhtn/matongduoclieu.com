@@ -206,7 +206,7 @@ Người Việt đưa mật ong vào ngôn ngữ một cách tinh tế:
 
 - **Tin vào nguồn gốc hơn là mẹo thử.** Các mẹo dân gian như thả mật vào nước, nhỏ lên giấy, xem kiến có bu không đều không đủ tin cậy để phân biệt mật thật với mật pha. Ngay cả ở châu Âu, đợt kiểm tra năm 2021–2022 phát hiện 46% mẫu mật ong nhập khẩu bị nghi pha trộn siro đường. Hãy chọn nơi bán có địa chỉ nuôi ong rõ ràng, có thể truy xuất nguồn gốc và có kết quả kiểm nghiệm.
 - **Kết tinh không phải là mật giả.** Như đã nói ở trên, đó là hiện tượng tự nhiên.
-- **Đừng đun nóng mật quá mức.** Nhiệt độ cao làm mất enzyme và hương thơm, đồng thời làm tăng hàm lượng HMF, một chỉ số cho thấy mật đã bị nung nóng hoặc để quá lâu. Khi pha, nên dùng nước ấm thay vì nước sôi.
+- **Đừng đun nóng mật quá mức.** Nhiệt độ cao làm mất enzyme và hương thơm, đồng thời làm tăng hàm lượng HMF, một chỉ số cho thấy mật đã bị nung nóng hoặc để quá lâu. Khi pha, nên dùng nước ấm thay vì nước sôi. Đọc thêm: [Mật ong pha nước nóng có hỏng không? Mật ong có hết hạn không?](/bai-viet/mat-ong-nuoc-nong)
 - **Bảo quản kín, nơi khô mát.** Không cần để tủ lạnh; dùng thìa khô để tránh mật hút ẩm và lên men.
 - **Không cho trẻ dưới 1 tuổi dùng mật ong**, kể cả pha vào sữa hay nước.
 - **Mật ong không thay thế thuốc chữa bệnh.** Nếu dùng mật ong kết hợp dược liệu để hỗ trợ sức khoẻ, hãy tham khảo thầy thuốc, đặc biệt với phụ nữ có thai, người tiểu đường và người có cơ địa dị ứng.

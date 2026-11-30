@@ -61,7 +61,7 @@ Nước ấm pha chanh và mật ong là thức uống dễ chịu khi đau họ
 
 Đây có lẽ là bài thuốc được truyền nhau nhiều nhất, nên mình nói kỹ hơn một chút.
 
-Sách Đỗ Tất Lợi có nhắc tới dùng mật ong cho bệnh loét dạ dày, kèm một đơn gồm mật ong, cam thảo và trần bì. Còn nghiên cứu hiện đại về nghệ cho kết quả thận trọng hơn nhiều người nghĩ:
+Sách Đỗ Tất Lợi có nhắc tới dùng mật ong cho bệnh loét dạ dày, kèm một đơn gồm mật ong, cam thảo và trần bì. Còn nghiên cứu hiện đại về nghệ cho kết quả thận trọng hơn nhiều người nghĩ (xem đầy đủ trong bài [Nghệ: Củ Vàng Đắng Cay Và Những Lời Thổi Phồng Về Curcumin](/bai-viet/nghe)):
 
 - **Với chứng khó tiêu (không có loét):** một [thử nghiệm mù đôi ở Thái Lan năm 2023](https://bmjgroup.com/turmeric-may-be-as-good-for-treating-indigestion-as-drug-to-curb-excess-stomach-acid) cho thấy curcumin không kém thuốc omeprazole. Đây là kết quả đáng chú ý, nhưng dùng curcumin liều được kiểm soát, không phải nghệ mật ong tự làm. Một số người thừa cân dùng curcumin có men gan hơi xấu đi.
 - **Với loét dạ dày:** [một thử nghiệm nhỏ ở Thái Lan](https://li01.tci-thaijo.org/index.php/SRIMEDJ/article/view/13058) trên 50 bệnh nhân cho thấy khả năng lành vết loét tương đương, nhưng **tỉ lệ diệt vi khuẩn *H. pylori* thấp hơn hẳn** so với phác đồ chuẩn.
@@ -140,7 +140,7 @@ Một vài bài khác có trong sách cổ và sách Đông y, nhưng mình chư
 
 1. **Bài thuốc chỉ để hỗ trợ triệu chứng nhẹ.** Bệnh nặng, kéo dài hoặc có dấu hiệu báo động thì phải đi khám.
 2. **Đừng bỏ thuốc đang dùng.** Thuốc huyết áp, tiểu đường, chống đông không được đổi bằng mật ong.
-3. **Tự nhiên không có nghĩa là an toàn.** Từ thuốc đắng tới hũ tỏi ngâm mật, cái gì cũng cần đúng người, đúng liều, đúng cách.
+3. **Tự nhiên không có nghĩa là an toàn.** Từ thuốc đắng tới hũ tỏi ngâm mật, cái gì cũng cần đúng người, đúng liều, đúng cách. Ngay cả một vị thuốc quý như [tam thất](/bai-viet/tam-that) — bột trộn mật ong uống bồi bổ — cũng tuyệt đối cấm với phụ nữ có thai và người đang dùng thuốc chống đông.
 
 ## Lời kết
 

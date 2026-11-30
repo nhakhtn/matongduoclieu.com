@@ -5,7 +5,7 @@ excerpt: Từ những con thuyền của người Nam Đảo cách đây năm ng
 category: duoc-lieu
 cover: posts/gung/01-cu-gung-tuoi.webp
 author: Nguyễn Đoàn Đức Nhã
-products: mat-ong-hoa-nhan-hnt-200g, mat-ong-hoa-vai-san-vlog-1l
+products: mat-ong-hoa-nhan-hnt-200g, mat-ong-hoa-vai-san-vlog-1l, vien-ngam-gung-an-khuong
 ---
 
 Mùa đông, chỉ cần ngửi thấy mùi gừng nướng thoảng ra từ quán phở đầu ngõ là đã thấy ấm người. Mùi ấy gắn với quá nhiều thứ trong đời sống người Việt: bát cháo gà của mẹ khi con ốm, chén trà gừng của bà ngoại những chiều trở trời, đĩa mứt gừng đỏ au trên khay bánh ngày Tết, và cả củ gừng giã với rượu mà người ta dùng để đánh gió khi cảm lạnh.

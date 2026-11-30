@@ -58,6 +58,7 @@ Mô hình **cụm chủ đề**: mỗi chủ đề lớn có một bài trụ c�
 - ✅ Ong dú: nuôi ong không kim làm cảnh, mật ong dú (`content/posts/ong-du.md`)
 - ✅ Mật ong rừng hay mật ong nuôi (`content/posts/mat-ong-rung-va-mat-ong-nuoi.md`)
 - ✅ Sữa ong chúa, phấn hoa, keo ong (`content/posts/sua-ong-chua-phan-hoa-keo-ong.md`)
+- ✅ Mật ong pha nước nóng có hỏng không? Mật ong có hết hạn không? (`content/posts/mat-ong-nuoc-nong.md`)
 
 ### Cụm Dược liệu (mỗi vị một bài trụ cột)
 - ✅ **Nhân sâm**: "Nhân Sâm: Huyền Thoại Của Rễ Cây Hình Người" (`content/posts/nhan-sam.md`)
@@ -68,7 +69,9 @@ Mô hình **cụm chủ đề**: mỗi chủ đề lớn có một bài trụ c�
 - ✅ **Đông trùng hạ thảo**: "Đông Trùng Hạ Thảo: Con Sâu Đắt Hơn Vàng Và Những Điều Ít Ai Kể" (`content/posts/dong-trung-ha-thao.md`)
 - ✅ **Linh chi**: "Nấm Linh Chi: Từ Tiên Thảo Trong Truyền Thuyết Tới Chiếc Nấm Trồng Trên Mùn Cưa" (`content/posts/linh-chi.md`)
 - ✅ **Gừng**: "Gừng: Củ Rễ Cay Nồng Đi Khắp Năm Châu" (`content/posts/gung.md`)
-- Tam thất, hà thủ ô đỏ, cam thảo, nghệ, táo đỏ, kỷ tử
+- ✅ **Tam thất**: "Tam Thất: Củ Thuốc Vàng Không Đổi Của Núi Cao Phía Bắc" (`content/posts/tam-that.md`)
+- ✅ **Nghệ**: "Nghệ: Củ Vàng Đắng Cay Và Những Lời Thổi Phồng Về Curcumin" (`content/posts/nghe.md`)
+- Hà thủ ô đỏ, cam thảo, táo đỏ, kỷ tử
 - Bài nối hai cụm: ✅ "Mật ong trong bào chế Đông y", ✅ "Sâm ngâm mật ong", ✅ "Quế và mật ong"; còn có thể viết "Gừng mật ong"…
 
 ## Giai đoạn 4: Sản phẩm Shopee
