@@ -179,6 +179,8 @@ Từ những cánh đồng Ấn Độ nơi nghệ được trồng và tôn kín
 
 *Bài viết mang tính chất tổng hợp thông tin, không thay thế lời khuyên của bác sĩ hoặc thầy thuốc. Nghệ là dược liệu và thực phẩm, không phải thuốc chữa bệnh. Không cho trẻ dưới 1 tuổi ăn mật ong dưới bất kỳ hình thức nào.*
 
+---
+
 ### Tài liệu tham khảo
 
 - Cây nghệ (khương hoàng, uất kim): mô tả, phân bố, thu hái, chế biến, thành phần hoá học, công dụng, liều dùng: GS. Đỗ Tất Lợi, *Những cây thuốc và vị thuốc Việt Nam*, bản trực tuyến (tái bản nội dung sách) tại [caythuocvithuoc.com](https://caythuocvithuoc.com/nghe-uat-kim-khuong-hoang-curcuma-longa-curcuma-domestica)

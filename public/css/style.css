@@ -115,7 +115,7 @@ section { margin-top: 40px; }
 .product-card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
 .product-card .price { color: var(--shopee); font-size: 1.1rem; }
 .price-note { color: var(--muted); font-size: 0.78rem; margin-top: -4px; }
-.product-card .btn { margin-top: 6px; }
+.product-card .btn { margin-top: auto; }
 .disclosure { margin-top: 24px; font-size: 0.85rem; color: var(--muted); }
 
 .post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
@@ -125,19 +125,27 @@ section { margin-top: 40px; }
 .post-card h3 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
 .post-card h3 a { color: var(--text); text-decoration: none; }
 .post-card h3 a:hover { color: var(--honey-dark); }
-.post-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.post-card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .tag { align-self: flex-start; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; text-decoration: none; color: var(--honey-dark); font-weight: 600; }
 time { color: var(--muted); font-size: 0.88rem; }
 
 /* Article */
 .post-header { max-width: 720px; }
 .post-header h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; margin: 0 0 8px; }
+/* Trang bài viết: cột nội dung 720px căn giữa, các mục liên quan cùng độ rộng */
+.page-article .post-header,
+.page-article .prose { margin-inline: auto; }
+.page-article .breadcrumbs,
+.page-article .related { max-width: 720px; margin-inline: auto; }
 .post-meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 24px; }
 .prose { max-width: 720px; font-size: 1.05rem; }
 .prose h2 { margin-top: 2em; line-height: 1.3; }
 .prose h3 { margin-top: 1.6em; }
+/* Danh sách trong bài: giãn cách giữa các mục, thụt đầu dòng rõ ràng */
+.prose ul, .prose ol { padding-left: 1.5em; }
+.prose li { margin-bottom: 8px; }
 .prose figure { margin: 28px 0; }
-.prose figure img { display: block; width: 100%; border-radius: 10px; background: var(--border); }
+.prose figure img { display: block; width: 100%; border-radius: 10px; background: var(--border); border: 1px solid var(--border); }
 .prose figure.narrow { max-width: 420px; margin-inline: auto; }
 /* Video YouTube: ảnh bìa + nút ▶ (js/site.js thay bằng trình phát khi bấm) */
 .prose .yt-lite, .prose figure.video iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; overflow: hidden; background: #000; }
@@ -150,7 +158,7 @@ time { color: var(--muted); font-size: 0.88rem; }
 .prose figcaption a { color: inherit; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; margin: 20px 0; font-size: 0.95rem; }
 .prose th, .prose td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
-.prose th { background: #f6ecd6; }
+.prose th { background: #f6ecd6; white-space: nowrap; }
 .prose tr:nth-child(even) td { background: #fffdf7; }
 .related { border-top: 1px solid var(--border); padding-top: 24px; }
 
@@ -165,9 +173,10 @@ time { color: var(--muted); font-size: 0.88rem; }
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); background: var(--card); padding-block: 36px 28px; color: var(--muted); font-size: 0.9rem; }
 .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
-/* Trang bài viết: footer cùng độ rộng với cột nội dung (.prose 720px) */
+/* Trang bài viết: footer cùng độ rộng với cột nội dung (.prose 720px), căn giữa */
 .page-article .site-footer .footer-grid,
-.page-article .site-footer .copyright { max-width: 720px; }
+.page-article .site-footer .copyright { max-width: 720px; margin-inline: auto; }
+.page-article .site-footer .footer-grid { justify-content: flex-start; gap: 48px; }
 .footer-grid p { margin: 4px 0 0; }
 .footer-links { display: flex; flex-direction: column; gap: 4px; }
 .footer-links a, .footer-grid a { color: var(--muted); }
